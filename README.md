@@ -1,3 +1,4 @@
+🔗 **Live Demo:** https://huggingface.co/spaces/nidna/techburstor-ai-course-recommender
 # TechBurstor AI Course Recommender 🎓🤖
 
 A beginner Generative AI project that recommends tech courses to students based on their interests, using a locally-run Hugging Face language model (Flan-T5) and a simple Gradio web interface.
